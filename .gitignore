@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+outputs/
+# never commit the dataset, real keys, or token dumps
+dataset/
+*.pem
+*.key
+
+# Square 1: keep dataset tracked; never commit the zip artifact
+!dataset/
+!dataset/**
+dataset.zip
