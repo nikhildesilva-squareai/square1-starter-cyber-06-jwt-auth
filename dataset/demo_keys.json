@@ -1,0 +1,10 @@
+{
+  "_warning": "DEMO ONLY \u2014 these are fake throwaway values, NOT production keys.",
+  "hs256_secret": "sq1-DEMO-hs256-secret_NOT_A_REAL_KEY_REPLACE_ME",
+  "decoy_hs256_secret": "sq1-DEMO-decoy-secret_ALSO_FAKE_DO_NOT_USE",
+  "expected_issuer": "https://auth.square1.example",
+  "expected_audience": "square1-api",
+  "anchor_now_unix": 1767225600,
+  "anchor_now_iso": "2026-01-01T00:00:00Z",
+  "rs256_note": "For the RS256 stretch goal, generate your own demo RSA keypair locally (e.g. `openssl genrsa` or cryptography) \u2014 do not ship a private key in the repo. Publish only the public JWK."
+}

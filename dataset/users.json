@@ -1,0 +1,322 @@
+[
+  {
+    "user_id": 1001,
+    "username": "noah.dube",
+    "email": "noah.dube@square1.example",
+    "role": "admin",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$YVZacCQW2m7CEs3b$jYgAFg62hrLrgZMztQEcGIxTx4btYsL5",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1002,
+    "username": "nina.dube",
+    "email": "nina.dube@square1.example",
+    "role": "admin",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$o4I7yRPRYoMWDswg$br351il-THMpEBeAi57sXq-Suy5meEDt",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1003,
+    "username": "rhys.moss",
+    "email": "rhys.moss@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$TYGg0iM-oYvKl4Nx$OlFRcx5RLDoiOJYXw0T5ja-_TOPjU1YQ",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1004,
+    "username": "theo.frost",
+    "email": "theo.frost@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$EMK0ofVzTCrDCRLC$H3lVs742wlqJNGMRbap_-DyTGHL3laPk",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1005,
+    "username": "jack.dube",
+    "email": "jack.dube@square1.example",
+    "role": "admin",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$pNfTMRfyKF0XB3t3$OURvfz25Ngug-uuLIoR_JyviTb7TS9yu",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1006,
+    "username": "uma.park",
+    "email": "uma.park@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$w7eu9yJ9LWlpSmlT$IjHR54Fy1l4fOosTRc80eNCuscvqMYEw",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1007,
+    "username": "ren.kim",
+    "email": "ren.kim@square1.example",
+    "role": "admin",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$TMzHeTW_h1QpuxY6$pxCDkBHueKt65rfwKjDpbwHcIin0ZSrV",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1008,
+    "username": "lena.park",
+    "email": "lena.park@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$nUL3TzVrkcR0-g7V$Clxqb3QJBc5KHnnXdcgxYxYS6eXg3s9J",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1009,
+    "username": "zoe.moss",
+    "email": "zoe.moss@square1.example",
+    "role": "admin",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$mtHGI0U8LtUXLy0z$R94NzmN-4gEx4P3LQeBzybv0xcdtqjOq",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1010,
+    "username": "ren.park",
+    "email": "ren.park@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$l9vdxxXhPo4XgXt1$SWlvgeQFmZHbBYoJb7zJI47a1z7I11Ed",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1011,
+    "username": "ada.moss",
+    "email": "ada.moss@square1.example",
+    "role": "admin",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$zsKZePyF5to_ULOQ$80dGFBL31sPHBhmTWuZ8omdOvJAtYbeN",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1012,
+    "username": "noah.tan",
+    "email": "noah.tan@square1.example",
+    "role": "admin",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$cqzPTW6bU5p3reMH$LLX1WPi1zG9OvpT7ZwXvNhbfy0ZMVZVo",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1013,
+    "username": "wren.frost",
+    "email": "wren.frost@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$SXXjO7pBWdKw7ewO$uz4N21XGCEgFQOvq4_UoS9xiL29XXHOp",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1014,
+    "username": "mia.tan",
+    "email": "mia.tan@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$k42tyLzcAP_BcxCq$U3HAaCf4CGgnWP9q0qNj0LoxO1K-vL4q",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1015,
+    "username": "ivy.ng",
+    "email": "ivy.ng@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$aWANF4B1hMXaiuy4$FZJfsg6WPXaMJZG3eBtJKXokj-ZqeESA",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1016,
+    "username": "uma.kim",
+    "email": "uma.kim@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$Vg1CskpW4X40TDdy$wgGNKmmbimE3yR89cuUvTbABB680M1qh",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1017,
+    "username": "lena.haddad",
+    "email": "lena.haddad@square1.example",
+    "role": "auditor",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$oDlwFmwHtFeCojUe$cQXFVuPsPvZ5csNdgL6Y6H2fvH64ASCz",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1018,
+    "username": "ren.okafor",
+    "email": "ren.okafor@square1.example",
+    "role": "admin",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$bPEb-IJddkMgOFzH$NBLaQo0dhreFVfzJ-1oJc0jDprx8n7FF",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1019,
+    "username": "noah.patel",
+    "email": "noah.patel@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$XvMQ513gqCBDwa10$83E7tOEVzjMw2ru4XixTTgRkBM_Ru0eU",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1020,
+    "username": "tara.kim",
+    "email": "tara.kim@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$3xJL2zuG_wT-VS7C$Fa0lfmq5LrgJ5s2pQqadbkzQBE_rT5eg",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1021,
+    "username": "mia.ali",
+    "email": "mia.ali@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$zVhcpn1z9aCdJJ4V$C7rqwZlacmoSZHHJ-zmnCnDc8C2tLnZ-",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1022,
+    "username": "liam.haddad",
+    "email": "liam.haddad@square1.example",
+    "role": "admin",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$iIn_JKHwfa3snXga$l-_YLOvfb5aftyHLFPurK9pTzEwNrNTs",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1023,
+    "username": "wren.ali",
+    "email": "wren.ali@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$onXMWCWmyZzWPEaX$Ue90S3h51gXRl8gm-CJk9UwzDGvwPHh7",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1024,
+    "username": "ren.dube",
+    "email": "ren.dube@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$FMstFdTsnUbvo5V8$-8jOqzz5nn0gZPBwAWUV8JuJOCkHxVyS",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1025,
+    "username": "tara.reyes",
+    "email": "tara.reyes@square1.example",
+    "role": "auditor",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$XYRYRFV1KvSvtOFU$52mFi1zJSoVOC4vZX4BccB_b2EiIXogF",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1026,
+    "username": "leo.frost",
+    "email": "leo.frost@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$18pq5V239opCXecj$4J9bTQ1Q1Y21M9FQqZ7LG1s_fqo-7Res",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1027,
+    "username": "mia.okafor",
+    "email": "mia.okafor@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$-uvPqM6m9LqsURy6$JahS8P8UxsRGDBhSH-mUG347WZ2VwH_q",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1028,
+    "username": "wren.silva",
+    "email": "wren.silva@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$id6TCZHBKSS6zwqO$0Uz7i0bD9F5bPVlPwRlt1KXIxHWHkenO",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1029,
+    "username": "wren.haddad",
+    "email": "wren.haddad@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$-jbx80tKhKJol3lK$XTcyn7XI2oMj9dDnnO2GQWNDy_0ojaDv",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1030,
+    "username": "liam.kim",
+    "email": "liam.kim@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$KUN_C-kFfkxbhWJv$Ztko-DBTDP5cUssmGfZE5IkcRxdxxqS_",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1031,
+    "username": "sana.ortiz",
+    "email": "sana.ortiz@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$Quu45LHssB3J5tOE$5R40ePG54FBVRqkFVJuixWzP6FXuoWKp",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1032,
+    "username": "ada.haddad",
+    "email": "ada.haddad@square1.example",
+    "role": "auditor",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$sfcuGIb0krydmi2_$qh5HYcScMEPlzVsBlPzS73eHnvJiP7A9",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1033,
+    "username": "ava.patel",
+    "email": "ava.patel@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$0szD1B1PVOQWpD0n$JlEqvyCH5C2qaAFejyZxmUIfTbhDTOPf",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1034,
+    "username": "ava.silva",
+    "email": "ava.silva@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$Sl9xT_fAfv_jAATH$Cd0GUt2dyfgkldJ_CpMwgD7jBm97d9Yk",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1035,
+    "username": "uma.ng",
+    "email": "uma.ng@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$0rzKOpIKgEfSGb8h$fx6ZBPEJe63IsST4PmowHy-76Uuh1p6B",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1036,
+    "username": "rhys.ali",
+    "email": "rhys.ali@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$Qn8kMxu1Q93dGtvN$WAptBvHrJLd0dZoVQQ4uvRC2cdM0AI0h",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1037,
+    "username": "ada.patel",
+    "email": "ada.patel@square1.example",
+    "role": "user",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$Rb107e_dsxQ8r8dl$Hm0e-TT5Ck1B9NghENgTfaK0JIITeLGp",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1038,
+    "username": "ivy.shah",
+    "email": "ivy.shah@square1.example",
+    "role": "user",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$OIpUSZ4z1fXGPsDs$REPJfw4xXQYLztCYenUhjuT88CVjMUyi",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1039,
+    "username": "sana.patel",
+    "email": "sana.patel@square1.example",
+    "role": "admin",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$u0vtIxEUs792E0tr$_rSqAX_5WvfjCH0qqT6WmKqzdC4fnNru",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  },
+  {
+    "user_id": 1040,
+    "username": "ada.reyes",
+    "email": "ada.reyes@square1.example",
+    "role": "admin",
+    "password_hash": "pbkdf2_sha256$DEMO$210000$5UHmyNKm09iT85AE$aSjfqWjc8BtH5bVJB29V1J6hIUBnNPzL",
+    "note": "FAKE demo account \u2014 synthetic hash, not a real credential."
+  }
+]

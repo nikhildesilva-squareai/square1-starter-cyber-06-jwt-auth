@@ -1,0 +1,6 @@
+PyJWT>=2.8
+pytest>=8.0
+# Optional — only if you build the bundled login/OAuth flow as a web app:
+# Flask>=3.0
+# Stretch only (RS256 / your own demo keypair) — not needed for the core task:
+# cryptography>=42.0
